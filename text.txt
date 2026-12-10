@@ -1,0 +1,20 @@
+working directory---stagging area--local repo--remote repo
+test-project--------git add--------git commit--git push
+  
+  tracked
+untracked
+
+
+git add . (all the file git add)
+git restore the file name
+  
+
+  changes control 
+  version control
+ git commit -m "ghggj"
+ git log
+ git log --oneline(only id and message not author name)
+git reset --soft HEAD^ (RETURN back to stagng area called uncommit)
+git reset --hard HEAD^(RETURN back to woring directory called uncommit)
+git checkout "code" (ager line remove kore dibe)
+git checkout master(shob ager moto chole ashbe)
