@@ -29,7 +29,8 @@ git checkout master(shob ager moto chole ashbe)
   git revert(undo the changes but keep commit history)
 
 
-
-
+ git remote remove origin
+ git remote add upstream https://github.com/NusratJahanRimu/testing-1st-rep.git
+git remote show upstream (details show)
 gitignore(hide something)
-such that file .env file,*.txt(all txt file),!main.txt,test?.txt,temp/
+such that file .env file,*.txt(all txt file),!main.txt,test?.txt,temp/(for folder)
