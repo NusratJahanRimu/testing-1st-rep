@@ -18,3 +18,18 @@ git reset --soft HEAD^ (RETURN back to stagng area called uncommit)
 git reset --hard HEAD^(RETURN back to woring directory called uncommit)
 git checkout "code" (ager line remove kore dibe)
 git checkout master(shob ager moto chole ashbe)
+  
+
+
+
+
+
+
+
+  git revert(undo the changes but keep commit history)
+
+
+
+
+gitignore(hide something)
+such that file .env file,*.txt(all txt file),!main.txt,test?.txt,temp/
